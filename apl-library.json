@@ -1,0 +1,20 @@
+{
+  "name": "aiocron",
+  "package": "aiocron",
+  "version": "1.0.0",
+  "title": "مكتبة aiocron للغة APL",
+  "description": "مكتبة aiocron للغة APL. كلمات عربية للغة APL تلف حزمة aiocron.",
+  "entry": "aiocron_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiocron"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiocron"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiocron"
+}
